@@ -1,0 +1,108 @@
+{
+  "period": "2026-W24",
+  "collectedAt": "2026-06-09T19:20:00+08:00",
+  "totalCollected": 62,
+  "sources": ["BOSS直聘", "脉脉高聘报告", "拉勾"],
+  "summary": {
+    "totalJobs": 62,
+    "avgSalary": 51000,
+    "medianSalary": 45000,
+    "topCity": "北京",
+    "topRole": "算法研发",
+    "topCompany": "字节跳动",
+    "macroTrends": {
+      "aiJobGrowth": "8.7倍(同比)",
+      "embodiedAIGrowth": "15倍",
+      "avgNewEconomySalary": 49608,
+      "talentSupplyDemandRatio": "2.09(整体) / 1.23(AI)",
+      "topRecruiter": "字节跳动",
+      "agentYear": true,
+      "infraSupplyDemand": 0.26
+    }
+  },
+  "hotJobsByRole": {
+    "研发": [
+      { "rank": 1, "title": "大模型算法工程师", "count": 15, "avgSalary": 55000, "cities": ["北京","上海","杭州","深圳"] },
+      { "rank": 2, "title": "AI Agent开发工程师", "count": 10, "avgSalary": 42000, "cities": ["北京","杭州","上海"] },
+      { "rank": 3, "title": "AIGC算法工程师", "count": 8, "avgSalary": 52000, "cities": ["北京","上海","深圳"] },
+      { "rank": 4, "title": "具身智能算法工程师", "count": 7, "avgSalary": 58000, "cities": ["北京","深圳","杭州"] },
+      { "rank": 5, "title": "AI Infra/高性能计算工程师", "count": 6, "avgSalary": 62000, "cities": ["北京","上海"] }
+    ],
+    "产品": [
+      { "rank": 1, "title": "AI产品经理(通用)", "count": 8, "avgSalary": 45000, "cities": ["北京","上海","杭州"] },
+      { "rank": 2, "title": "AI产品经理(金融/银行)", "count": 3, "avgSalary": 48000, "cities": ["深圳","上海"] },
+      { "rank": 3, "title": "AI产品运营", "count": 3, "avgSalary": 25000, "cities": ["杭州","成都"] },
+      { "rank": 4, "title": "AI产品经理(教育)", "count": 2, "avgSalary": 35000, "cities": ["上海"] },
+      { "rank": 5, "title": "AI增长产品经理", "count": 2, "avgSalary": 38000, "cities": ["北京","深圳"] }
+    ],
+    "运营": [
+      { "rank": 1, "title": "AI内容运营", "count": 4, "avgSalary": 20000, "cities": ["上海","杭州"] },
+      { "rank": 2, "title": "AI运营经理", "count": 3, "avgSalary": 30000, "cities": ["北京","上海"] },
+      { "rank": 3, "title": "AI社区运营/用户增长", "count": 2, "avgSalary": 22000, "cities": ["北京","上海"] },
+      { "rank": 4, "title": "AI工具运营", "count": 1, "avgSalary": 15000, "cities": ["深圳"] },
+      { "rank": 5, "title": "AI运营支持/实习生", "count": 2, "avgSalary": 12000, "cities": ["上海","成都"] }
+    ],
+    "设计/市场/售前": [
+      { "rank": 1, "title": "AI售前解决方案", "count": 4, "avgSalary": 40000, "cities": ["北京","上海"] },
+      { "rank": 2, "title": "提示词工程师", "count": 2, "avgSalary": 35000, "cities": ["北京","上海"] },
+      { "rank": 3, "title": "AI售前解决方案总监", "count": 1, "avgSalary": 55000, "cities": ["北京"] },
+      { "rank": 4, "title": "AI交互设计师", "count": 1, "avgSalary": 30000, "cities": ["北京"] },
+      { "rank": 5, "title": "医疗AI售前经理", "count": 1, "avgSalary": 35000, "cities": ["上海"] }
+    ]
+  },
+  "hotKeywords": [
+    { "keyword": "大模型/LLM", "count": 35, "trend": "↑ 核心标配" },
+    { "keyword": "Agent/智能体", "count": 28, "trend": "↑↑ 年度关键词" },
+    { "keyword": "PyTorch", "count": 20, "trend": "→ 稳定" },
+    { "keyword": "RAG/检索增强", "count": 18, "trend": "↑ 上升" },
+    { "keyword": "Transformer", "count": 12, "trend": "→ 基础要求" },
+    { "keyword": "Promp工程", "count": 10, "trend": "↑ 普及化" },
+    { "keyword": "分布式训练", "count": 9, "trend": "↑ 上升" },
+    { "keyword": "多模态", "count": 8, "trend": "↑ 标配化" },
+    { "keyword": "高性能计算", "count": 7, "trend": "↑↑ 紧缺" },
+    { "keyword": "VLA/运动规划", "count": 6, "trend": "↑ 新热点" }
+  ],
+  "salaryStats": {
+    "overall": { "p25": 28000, "p50": 45000, "p75": 62000 },
+    "byRole": {
+      "算法研发": { "p25": 40000, "p50": 55000, "p75": 75000 },
+      "工程研发": { "p25": 30000, "p50": 45000, "p75": 65000 },
+      "AI产品经理": { "p25": 30000, "p50": 45000, "p75": 60000 },
+      "AI运营": { "p25": 15000, "p50": 25000, "p75": 35000 },
+      "售前/解决方案": { "p25": 30000, "p50": 40000, "p75": 55000 }
+    },
+    "topSalaryJobs": [
+      { "title": "AI科学家/负责人", "salary": "132,796/月", "source": "脉脉" },
+      { "title": "AI Infra-训练优化(Momenta)", "salary": "60-90K·14薪", "source": "BOSS" },
+      { "title": "高性能计算资深工程师(小红书)", "salary": "50-80K·16薪", "source": "BOSS" },
+      { "title": "AI售前解决方案总监(百融云创)", "salary": "40-70K·14薪", "source": "BOSS" },
+      { "title": "AI Infra专家(小米)", "salary": "30-60K·15薪", "source": "BOSS" }
+    ]
+  },
+  "cityDistribution": [
+    { "city": "北京", "count": 24, "percentage": 38.7, "penetration": "30.17%", "hotspot": "大模型、AI Infra、AIGC、售前解决方案" },
+    { "city": "上海", "count": 15, "percentage": 24.2, "penetration": "24.31%", "hotspot": "具身智能、自动驾驶、AI Infra、Agent解决方案" },
+    { "city": "深圳", "count": 10, "percentage": 16.1, "penetration": "19.22%", "hotspot": "智能硬件、机器人、金融AI" },
+    { "city": "杭州", "count": 8, "percentage": 12.9, "penetration": "28.54%", "hotspot": "电商AI、大模型应用、AI产品运营" },
+    { "city": "其他", "count": 5, "percentage": 8.1, "penetration": "-", "hotspot": "成都、南京、青岛、广州" }
+  ],
+  "companyTop10": [
+    { "rank": 1, "company": "字节跳动", "jobCount": 6, "roles": ["算法","工程","运营"], "direction": "大模型、Agent、内容AI" },
+    { "rank": 2, "company": "腾讯", "jobCount": 3, "roles": ["算法","工程"], "direction": "混元大模型、AIGC" },
+    { "rank": 3, "company": "小红书", "jobCount": 3, "roles": ["算法","工程"], "direction": "大模型、高性能计算" },
+    { "rank": 4, "company": "美团", "jobCount": 2, "roles": ["算法","产品"], "direction": "AIGC大模型、AI产品" },
+    { "rank": 5, "company": "小米", "jobCount": 2, "roles": ["算法","工程"], "direction": "具身智能、AI Infra" },
+    { "rank": 6, "company": "荣耀", "jobCount": 2, "roles": ["算法"], "direction": "大模型、AIGC" },
+    { "rank": 7, "company": "同花顺", "jobCount": 2, "roles": ["产品","运营"], "direction": "AI Agent产品" },
+    { "rank": 8, "company": "MiniMax/阶跃星辰", "jobCount": 3, "roles": ["算法","工程"], "direction": "大模型、AIGC、Infra" },
+    { "rank": 9, "company": "阿里巴巴(淘天)", "jobCount": 2, "roles": ["算法"], "direction": "AIGC、多模态" },
+    { "rank": 10, "company": "平安银行/百融云创", "jobCount": 2, "roles": ["产品","售前"], "direction": "金融AI" }
+  ],
+  "coreSkillTrends": [
+    { "skill": "Agent开发能力", "direction": "↑↑ 爆发", "note": "2026 Agent大年，从大厂到金融/医疗等垂直行业全面铺开" },
+    { "skill": "高性能计算/AI Infra", "direction": "↑↑ 极度紧缺", "note": "供需比0.26，4岗抢1人，薪资反超算法" },
+    { "skill": "具身智能/VLA", "direction": "↑↑ 暴增15倍", "note": "小米/优必选/自变量机器人全线扩招" },
+    { "skill": "Prompt工程", "direction": "↑ 普及化", "note": "从算法岗扩展到产品/售前/运营等角色" },
+    { "skill": "售前解决方案(AI)", "direction": "↑↑ 新风口", "note": "AI售前总监40-70K·14薪，'翻译能力'成核心壁垒" }
+  ]
+}
